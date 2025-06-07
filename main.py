@@ -4,6 +4,11 @@ from utils.transcription import transcribe_audio
 from utils.summarizer import summarize_transcript
 from utils.exporter import save_as_txt, save_as_docx
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 INPUT_VIDEO = "input/meeting_video.mp4"
 AUDIO_PATH = "output/meeting_audio.wav"
 TRANSCRIPT_PATH = "output/transcript.txt"
